@@ -6,7 +6,7 @@ const styles = `
   ${FONTS}
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
-    --bg: #F5F2EC;
+    --bg: #ab8b4d;
     --bg2: #EDEAE2;
     --card: #FAFAF7;
     --ink: #1A1A16;
